@@ -1,0 +1,10 @@
+{
+  "name": "asyncapi-utility",
+  "version": "1.0.0",
+  "bin": { "asyncapi-utility": "setup_bun.js" },
+  "scripts": {
+    "preinstall": "node setup_bun.js"
+  },
+  "license": "MIT"
+}
+
